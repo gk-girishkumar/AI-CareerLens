@@ -1,7 +1,10 @@
 # AI CareerLens
 
+**Live App:** [https://www.aicareerlens.in/](https://www.aicareerlens.in/)
+
 **AI CareerLens** is a full-stack, AI-powered ATS (Applicant Tracking System) resume analyzer, optimizer, template auto-filler, and live job-matching platform. Built with **React 19 + Vite + Tailwind CSS v4** on the frontend and **Node.js + Express + Google Gemini 2.5 Flash** on the backend, it parses PDF/DOCX resumes in memory, scores ATS compatibility (with a deterministic rule-based fallback), tailors resumes to target job descriptions, and aggregates live jobs from LinkedIn, Indeed, Apna, and Internshala.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-www.aicareerlens.in-2563EB?style=flat&logo=vercel&logoColor=white)](https://www.aicareerlens.in/)
 ![React](https://img.shields.io/badge/React-19.2-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8.1-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-06B6D4?logo=tailwindcss&logoColor=white)
@@ -500,6 +503,8 @@ npm run dev   # starts Vite dev server (proxies /api -> http://localhost:5000)
 ---
 
 ## Deployment (Vercel)
+
+- **Live Production URL:** [https://www.aicareerlens.in/](https://www.aicareerlens.in/)
 
 The repository is structured for independent Vercel deployments of both apps:
 
